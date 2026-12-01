@@ -503,6 +503,10 @@ source: [The Information](https://x.com/GergelyOrosz/status/2059619322947834271)
 
 -    Fortune. (2026). [Anthropic wants investors to believe its 'total addressable market' is worth $30 trillion--nearly the size of the entire US economy](https://fortune.com/2026/08/26/anthropic-wants-investors-to-believe-its-market-is-worth-30-trillion-nearly-40-of-the-entire-us-stock-market/). 2026/08/26.
 
+![source: https://www.linkedin.com/feed/update/urn:li:activity:7533213424512733184/](img/openrouter-google-2026-11-29.jpg)
+
+source: [Peter Walker, Head of Insights at OpenRouter](https://www.linkedin.com/feed/update/urn:li:activity:7533213424512733184/) 2026/11/30
+
 
 ### Misc
 
