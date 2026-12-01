@@ -288,6 +288,7 @@ Media:
 -   WPN. (2026). [Cerebras Targets $1B Funding at $22B Valuation to Challenge Nvidia in AI Chips ](https://www.webpronews.com/cerebras-targets-1b-funding-at-22b-valuation-to-challenge-nvidia-in-ai-chips/). 2026/01/14.
 -   OpenAI. (2026). [OpenAI partners with Cerebras](https://openai.com/index/cerebras-partnership/). 2026/01/14.
 -   fnex.com. (2026). [Cerebras raises $1 billion Series H at $23B valuation](https://fnex.com/cerebras-raises-1-billion-series-h-at-23b-valuation/). 2026/02/10. -- Series H
+-   Haque, R. (2026). [Cerebras: The $23B company with a $140B path---and OpenAI, Amazon, and Meta already on board](https://www.rashadhq.com/news_and_blogs/cerebras-the-23b-company-with-a-140b-path-and-openai-amazon-and-meta-already-on-board/). 2026/03/15.
 -   Cerebras. (2026). [S-1 filing with the SEC](https://www.sec.gov/Archives/edgar/data/2021728/000162828024041596/cerebras-sx1.htm). 2026/04/17.
 -   CNBC. (2026). [AI chipmaker Cerebras files to go public after scrapping IPO plans last year](https://www.cnbc.com/2026/04/17/cerebras-new-ipo-ai-chips.html). 2026/04/17.
 -   Tech Insider. (2026). [Cerebras IPO filing: Inside the $510M revenue, $10B OpenAI deal, and $23B valuation reshaping the AI chip market](https://tech-insider.org/cerebras-ipo-filing-510m-revenue-openai-deal-23b-valuation-2026/). 2026/04/19.
@@ -309,6 +310,8 @@ Media:
     4.  OpenAI Jalapenjo (no prefill-decode disagg)
 -   Cerebras. (2026). [What it took to build wafer-scale, and why it lasts](https://www.cerebras.ai/blog/what-it-took-to-build-wafer-scale-and-why-it-lasts). 2026/11/05. (Reply to Culper)
 -   Cerebras. (2026). Video: [How the Cerebras CS-4 was engineered](https://www.youtube.com/watch?v=ViBWRctuDV4). 2026/11/09.
+-   Yahoo Finance. (2026). [Cerebras stock soars 20% on news of team-up with Nvidia](https://finance.yahoo.com/technology/article/cerebras-stock-soars-20-on-news-of-team-up-with-nvidia-131325797.html). 2026/12/01.
+-   CTOL Digital Solutions. (2026). [NVIDIA's Cerebras alliance could make OpenAI’s contracted megawatts more valuable](https://www.ctol.digital/news/nvidia-cerebras-alliance-openai-megawatt-inference-economics/). 2026/12/01.
 
 ![source: https://www.forbes.com/sites/karlfreund/2025/10/21/cerebras-groq-and-sambanova-line-up-to-compete-with-nvidia](img/cerebras-is-far-faster.png)
 
