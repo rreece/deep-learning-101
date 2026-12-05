@@ -5,12 +5,13 @@
 
 1.  [Datasets](#datasets)
 2.  [Evaluation methods](#evaluation-methods)
-3.  [Normalization](#normalization)
-4.  [Speech to text](#speech-to-text)
-5.  [Multimodal models](#multimodal-models)
-6.  [LoRA](#lora)
-7.  [RAG](#rag)
-8.  [More](#more)
+3.  [Numeric formats](#numeric-formats)
+4.  [Normalization](#normalization)
+5.  [Speech to text](#speech-to-text)
+6.  [Multimodal models](#multimodal-models)
+7.  [LoRA](#lora)
+8.  [RAG](#rag)
+9.  [More](#more)
 
 
 ## Datasets
