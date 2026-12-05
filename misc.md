@@ -48,11 +48,19 @@
 ![Figure from [METR](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/).](img/metr-aeci-anthropic-oct-2026.png)
 
 
+## Numeric formats
+
+-   Micikevicius, P. et al. (2017). [Mixed precision training](https://arxiv.org/abs/1710.03740).
+-   Noune, B. et al. (2022). [8-bit numerical formats for deep neural networks](https://arxiv.org/abs/2206.02915).
+-   Lemieux, G. & Overton, M.L. (2026). [The rise of low precision floating point](https://arxiv.org/abs/2611.00301).
+
+
 ## Normalization
 
 -   BatchNorm
--   LayerNorm, GroupNorm
--   OnlineNorm
+-   LayerNorm
+-   Wu, Y. & He, K. (2018). [Group normalization](https://arxiv.org/abs/1803.08494).
+-   Chiley, V. et al. (2019). [Online normalization for training neural networks](https://arxiv.org/abs/1905.05894).
 -   Zhu, J. et al. (2025). [Transformers without normalization](https://arxiv.org/abs/2503.10633).
 
 
