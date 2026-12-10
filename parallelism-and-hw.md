@@ -533,6 +533,10 @@ Research:
     -   Photonics
 -   MatX
     -   Reiner Pope (CEO)
+-   Mythic
+    -   Taner Ozcelik (CEO)
+    -   Mike Henry (Founding CEO 2012-2023)
+    -   Mythic. (2026). [An analog chip developed before ChatGPT now runs a modern language model](https://www.mythic.ai/newsroom/an-analog-chip-developed-before-chatgpt). 2026/12/09.
 -   Taalas
     -   Ljubisa Bajic (CEO) & Lejla Bajic (COO)
     -   Bajic, L. (2026). [The path to ubiquitous AI](https://taalas.com/the-path-to-ubiquitous-ai/). 2026/02/19.
