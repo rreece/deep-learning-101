@@ -441,6 +441,12 @@ Media:
 
 TODO: Research
 
+### Samna
+
+-    Nigel Toon (CEO)
+-    Financial Times. (2026). [UK chip entrepreneur behind Graphcore launches new venture](https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708?shareType=nongift&syn-25a6b1a6=1).
+
+
 ### Syntiant
 
 Media:
