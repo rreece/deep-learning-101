@@ -490,6 +490,8 @@ FLOPs ~ n_layers * [4 * d_model**2 + 2 * sequence_length * d_model + 2 * d_model
 -   [Open Weights and American AI Leadership](https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf). 2026/07/24.
 -   MIT. (2026). [AI and education: A watershed moment for MIT](https://orgchart.mit.edu/letters/ai-and-education-watershed-moment-mit). 2026/08/25.
 
+![AI math results in 2026 (source: [Philip Johnston on LinkedIn](https://lnkd.in/p/gxKHSRUB)).](img/economist-math-results-2026.jpeg)
+
 
 ### Market share
 
