@@ -559,6 +559,10 @@ Research:
 ## Neoclouds
 
 -   AI Brief. (2026). [AI inference providers](https://dailyaibrief.com/lists/ai-model-apis-inference-providers). 2026/11.
+-   Nebius
+-   AI&
+-   Gimlet Labs
+-   General Compute
 
 
 ## Benchmarking
@@ -574,6 +578,7 @@ For accuracy measurements, see [Evaluation methods](https://github.com/rreece/de
 ## Scaling
 
 -   Rosso, J., Lander, R., Brand, A., & Harris, J. (2021). *Production Kubernetes: Building Successful Application Platforms*.
+-   Zhong, Y. et al. (2024). [DistServe: Disaggregating prefill and decoding for goodput-optimized large language model serving](https://arxiv.org/abs/2401.09670).
 -   Tazi, N. et al. (2025). [The ultra-scale playbook: Training LLMs on GPU clusters](https://huggingface.co/spaces/nanotron/ultrascale-playbook).
 -   Nvidia. (2025). [Dynamo architecture and key features](https://github.com/ai-dynamo/dynamo/blob/main/docs/architecture.md).
 -   Huawei. (2025). [Serving large language models on Huawei CloudMatrix384](https://arxiv.org/abs/2506.12708).
@@ -588,6 +593,8 @@ For accuracy measurements, see [Evaluation methods](https://github.com/rreece/de
 -   Torres, J. (2026). [*Supercomputing for Artificial Intelligence*](https://jorditorresbcn.github.io/supercomputing-for-ai-book/).
 -   Tatvamasi, S. (2026). [Watch an LLM serve a request, token by token.](https://shubhamtatvamasi.com/llm-inference/).
 -   Wafer. (2026). [github.com/wafer-ai/gpu-perf-engineering-resources](https://github.com/wafer-ai/gpu-perf-engineering-resources).
+-   Usami, S., Vishwanath, V., & Bethel, E.W. (2026). [Prefill/decode-aware evaluation of LLM inference on emerging AI accelerators](https://arxiv.org/abs/2606.17104).
+-   Wu, H. et al. (2026). [Beyond the homogeneity wall: A system-level perspective on emerging accelerators for heterogeneous agent serving clusters](https://arxiv.org/abs/2612.15798).
 
 
 ## Conclusion
