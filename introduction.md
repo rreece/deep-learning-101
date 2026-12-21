@@ -38,10 +38,9 @@ In the setting of *supervized learning*, then we have a training dataset
 that has pairs of input samples, $\vec{x}$, and the true *label*
 of what the prediction should be, $\tilde{y}$.
 
-"Deep learning" was coined by Rina Dechter (1986).
-
+-   "Deep learning" was coined by Rina Dechter (1986).
 -   Dechter, R. (1986). Learning while searching in constraint-satisfaction problems. *AAAI-86 Proceedings*.
-
+-   Manokhin, V. (2026). [The core math behind transformers was not invented at Google -- It was published 53 years earlier in Soviet Georgia](https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01?postPublishedType=initial).
 
 ## Layers of a network are matrix-function sandwiches
 
