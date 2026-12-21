@@ -559,6 +559,7 @@ Research:
 ## Neoclouds
 
 -   AI Brief. (2026). [AI inference providers](https://dailyaibrief.com/lists/ai-model-apis-inference-providers). 2026/11.
+-   CoreWeave
 -   Nebius
 -   AI&
 -   Gimlet Labs
@@ -595,6 +596,7 @@ For accuracy measurements, see [Evaluation methods](https://github.com/rreece/de
 -   Wafer. (2026). [github.com/wafer-ai/gpu-perf-engineering-resources](https://github.com/wafer-ai/gpu-perf-engineering-resources).
 -   Usami, S., Vishwanath, V., & Bethel, E.W. (2026). [Prefill/decode-aware evaluation of LLM inference on emerging AI accelerators](https://arxiv.org/abs/2606.17104).
 -   Wu, H. et al. (2026). [Beyond the homogeneity wall: A system-level perspective on emerging accelerators for heterogeneous agent serving clusters](https://arxiv.org/abs/2612.15798).
+-   Nvidia. (2026). [Run any inference engine in its own container with a more modular dynamo](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/).
 
 
 ## Conclusion
